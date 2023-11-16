@@ -10,7 +10,7 @@ Strech Goal:  Prototyp pcb mit MUX um diskrete R, C zu vermessen
 - Komponenten Messung verstehen
 	- Widerstand
 	- Kapazität
-### Software
+## Software
 
 - ADG726 implementieren ✅
 - **Multiplexer test software:** usart mit ttester implementieren 🔜
@@ -26,7 +26,7 @@ Strech Goal:  Prototyp pcb mit MUX um diskrete R, C zu vermessen
 	  *WITH_SELFTEST Wenn Sie diese Option angeben, baut die Software eine Selbsttest-Funktion ein, die gestartet wird wenn Sie alle drei Prüfspitzen verbinden und eine Messung starten. Beispiel: CFLAGS += -DWITH_SELFTEST*  NICHT WIEDER AUFGETAUCHT 🍣
 	- Unzuverlässiges Verhalten - schlechtes micro usb Kabel? - Kabel gewechselt, fixed✅
 - MUX Steckbrett test ✅
-### Hardware
+## Hardware
 
 - Altium Platine mit 2 Metro mini und mux designen
 	- 27k widerstände zu tht machen ❌
