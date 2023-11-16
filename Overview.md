@@ -1,6 +1,6 @@
 ## Content
 
-- [transitortester-scanner](https://github.com/Jajaho/transistortester-scanner)
+- [transitortester-scanner](https://github.com/Jajaho/transistortester-scanner) (deprecated)
 	- MUX Breakout Altium Project
 	- Precompiled transistortester code
 - Bare Minimum Transistortester Code: [tsc_proto](https://github.com/Jajaho/tsc_proto)
