@@ -100,7 +100,7 @@ Strech Goal:  Prototyp pcb mit MUX um diskrete R, C zu vermessen
 - Adafruit Metro Mini usb port orientation checked
 
 ## 12.07.23
----
+
 - Mit Jonas Otto über mögliche Fehler bei uart mit stdio streams diskutiert
 - Nächste Troubleshooting schritte: Siehe goodnotes
 
