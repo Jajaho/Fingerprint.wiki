@@ -1,3 +1,4 @@
+## Random Notes
 - Ttester is C
 - Arduino wiring is C++
 
