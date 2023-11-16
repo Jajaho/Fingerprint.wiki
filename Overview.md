@@ -3,7 +3,7 @@
 - [transitortester-scanner](https://github.com/Jajaho/transistortester-scanner) (deprecated)
 	- MUX Breakout Altium Project
 	- Precompiled transistortester code
-- Bare Minimum Transistortester Code: [tsc_proto](https://github.com/Jajaho/tsc_proto)
+- Bare Minimum Transistortester Code: [Fingerprint](https://github.com/Jajaho/tsc_proto)
 - UART ringbuffer communication: [avr_gcc_uart](https://github.com/Jajaho/avr_gcc_uart)
 - [[Requierements & General Information|Setup Documentation]]
 - [[Notes on Operation]]
