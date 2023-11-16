@@ -1,8 +1,8 @@
 
 # Roadmap
----
+
 ## Präsentation 
----
+
 ca. 5 Seiten
 kurz geschrieben was gemacht wird.
 
@@ -11,7 +11,7 @@ Strech Goal:  Prototyp pcb mit MUX um diskrete R, C zu vermessen
 	- Widerstand
 	- Kapazität
 ### Software
----
+
 - ADG726 implementieren ✅
 - **Multiplexer test software:** usart mit ttester implementieren 🔜
 	- in AVR-LibC uart nachschauen, keine standard uart lib vorhanden
@@ -27,7 +27,7 @@ Strech Goal:  Prototyp pcb mit MUX um diskrete R, C zu vermessen
 	- Unzuverlässiges Verhalten - schlechtes micro usb Kabel? - Kabel gewechselt, fixed✅
 - MUX Steckbrett test ✅
 ### Hardware
----
+
 - Altium Platine mit 2 Metro mini und mux designen
 	- 27k widerstände zu tht machen ❌
 	- LT1004 verbinden ✅
@@ -51,10 +51,10 @@ Strech Goal:  Prototyp pcb mit MUX um diskrete R, C zu vermessen
 
 
 # Status Report
----
+
 
 ## 03.10.23
----
+
 - Widerstandsmessung wird alle 30 s automatisch gestartet.
 - Kondensatormessung wird alle 33 - 24 s wiederholt
 	- Evtl. wird 30s timer nach Abschluss der Messung gestartet?
@@ -74,29 +74,29 @@ Strech Goal:  Prototyp pcb mit MUX um diskrete R, C zu vermessen
 	- PCICR |= (1 << PCIE1); breaks the code?
 	-  Set auto mode once at beginning
 ## 02.10.23
----
+
 - I/O des supervisor uC konfiguriert
 - PCB- und uC onboard-led auf Knopfdruck leuchten lassen
 
 ## 12.09.23
----
+
 - Pullup on PB2 of supervisor mc has to be activated.
 - project will be uploaded on VE electronic (Bundesregierung)
 
 ## 10.08.23
----
+
 - Widerstände und LED geprüft mit Ohmmeter / Dioden Tester
 - UART converter wird durch pcb gepowered?
 
 ## 09.08.23
----  
+  
 - Finished soldering DualMetro Prototyp board
 ## 14.07.23
----  
+ 
 - Started routing dual metro prototyp pcb
 
 ## 13.07.23
----
+
 - Adafruit Metro Mini usb port orientation checked
 
 ## 12.07.23
@@ -105,12 +105,12 @@ Strech Goal:  Prototyp pcb mit MUX um diskrete R, C zu vermessen
 - Nächste Troubleshooting schritte: Siehe goodnotes
 
 ## 07.07.23
----
+
 - Letzten Komponenten zum Schaltplan hinzugefügt
 - Mit dual metro prototyp pcb layout (erneut) begonnen
 
 ## 06.07.23
----
+
 - TX des ttesters war nicht am richtigen pin des supervisor uC angesteckt...
 - Sobald dieser Teil des Codes nicht mehr aus kommentiert läuft der code nicht mehr, erkennbar da nachfolgendes blinken ausbleibt
 ``` C
@@ -126,7 +126,7 @@ fgets(buf, sizeof buf - 1, stdin)
 ```
 
 ## 01.07.23
----
+
 - ttester Messung durch supervisor gestartet und per adapter ausgelesen
 - verified adg726 brekout defaults to channel 1 (of 16)
 - Messung über mux ergibt folgenden output über serial:
@@ -185,7 +185,7 @@ Testing.
 
 
 ## 24.06.23
----
+
 - Connected metro boards together on breadboard
 - Successful com with ttester using under WSL:
 ``` shell
@@ -196,11 +196,11 @@ sudo picocom -b 9600 /dev/ttyUSB0
 	- Both buttons on the strip board breakout are connected to PD7
 
 ## 22.06.23
----
+
 - Altium Design DualMetro gestartet
 
 ## 14.06.23
----
+
 - *Jajaho/transistortester-scanner* auf H440 WSL gelkont
 - *transistortester-scanner (proto)* mega328/Makefile modifiziert
 - modifizierter ttester auf metro mini hochgeladen mit avrisp2
@@ -217,7 +217,7 @@ warning: #warning "No AUTO_CAL without WITH_SELFTEST!" [-Wcpp]
 - micro usb kabel getauscht, selbsttest kam nicht mehr auf bisher
 
 ## 13.06.23
----
+
 - 2x ADG726 auf Breakout aufgelötet, ein weiteres PCB zerstört
 -  SST Simple Serial Terminal auf Windows installiert
 - Serial output von ttester konnte nicht empfangen werden
@@ -390,24 +390,24 @@ Testing.
 Bat. 5.8V empty!OFF
 ```
 ## 11.06.23
----
+
 - AZN Mai 23 an Björn gesendet
 - mega328 aus Software/trunk .eep und .hex auf metro gespielt
 
 ## 08.06.23
----
+
 - Testprogramm erfolgreich mit avr-gcc 5.4.0 kompiliert und mit avrdude/avrispmk2 hochgeladen
 - ADG726 A und B Multiplexer können zu unterschiedlichen Pin Nummern in ihren respektablen Domänen geschaltet werden 
 - Implemented ADG726 setup und set channel functionality
 
 ## 07.06.23
----
+
 - **MUSS NOCH AZN ABGEBEN**
 - CMakeLists.txt zu tsc_proto/multiplexer hinzugefügt, Cmake findet compiler nicht
 - CMake buildsystem erfolgreich eingerichtet
 
 ## 06.06.23
----
+
 - Started development of *multiplexer.c*
 - Installed usbip on thinkpad e15
 
@@ -423,7 +423,7 @@ Todo:
 
 
 ## 04.06.23
----
+
 - Fixed usb/ip client
 - wsl_test1 erfolgreich geflashed
 - ssh ist kaka, github CLI setup
@@ -431,7 +431,7 @@ Todo:
 - GetResistance.c angeschaut
 
 ## 28.05.23
----
+
 - Es existiert eine Portierung des Transistor Testers in die Arduino IDE mit dem Namen [ArduTester](https://projecthub.arduino.cc/plouc68000/2deffc0d-6478-4298-8355-26f5cd82e68b) (v1.13)
 - .ino Dateien sollten für Platformio zu .cpp Dateien umbenannt werden [Source](https://community.platformio.org/t/import-arduino-project/16110)
 - Blinky unter Verwendung des Arduino Frameworks auf board geflashed.
@@ -485,7 +485,7 @@ Todo:
 
 
 ## 22.11.22 
----
+
 - No display connected
 - Protype measures Capacitor continously and reports measurement over USART to picocom 
 - Measures Resistor fine
