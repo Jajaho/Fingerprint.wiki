@@ -1,11 +1,10 @@
 ## Getting Setup For Development
 
 Installation instructions for three environments are provided:
-- [[Windows]]
-- [[Ubuntu Linux]]
-- [[WSL]] ``(Windows Subsystem for Linux)``
+- [Windows](https://github.com/Jajaho/Fingerprint/wiki/Development-Setup:-Windows)
+- [WSL2](https://github.com/Jajaho/Fingerprint/wiki/Development-Setup:-Windows-Subsystem-for-Linux-(WSL2))
 
-The latter is a virtual machine running Ubuntu on your Windows pc. It is the recommended solution for people who don't have a Linux machine setup and are ready to go.
+The latter is a virtual machine running Ubuntu on your Windows PC. It is the recommended solution for people who don't have a Linux machine setup and are ready to go.
 
 Useful Bash Commands
 
