@@ -1,5 +1,5 @@
 ## Content
----
+
 - [transitortester-scanner](https://github.com/Jajaho/transistortester-scanner)
 	- MUX Breakout Altium Project
 	- Precompiled transistortester code
@@ -9,7 +9,7 @@
 - [[Notes on Operation]]
 
 ## Aufgabe: Bau eines Demonstrations-Geräts
----
+
 ### Features:
 - Teststart per Knopfdruck, nicht über PC
 - Anzeige Pass/Fail per Led
@@ -23,6 +23,6 @@
 - Autoerkennungsfunktion aus
 
 ## Timeline
----
+
 - Demonstrator fertig in 12 Monaten (Ende 2023)
 - Erste Version des Demonstrator in 4 Montaen (Ende März 2023)
